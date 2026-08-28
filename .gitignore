@@ -1,4 +1,433 @@
-target/*
+# ============================================================
+# Maven
+# ============================================================
+
+# Maven build output
+target/
+
+# Maven generated files
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Maven wrapper - keep the wrapper scripts and JAR
+# .mvn/wrapper/maven-wrapper.jar
+# .mvn/wrapper/maven-wrapper.properties
+
+# Maven wrapper downloaded distribution
+.mvn/wrapper/maven-wrapper.jar
+
+
+# ============================================================
+# Java
+# ============================================================
+
+# Compiled Java classes
+*.class
+
+# Java archives
+*.jar
+*.war
+*.ear
+
+# Native libraries
+*.dll
+*.so
+*.dylib
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+
+# ============================================================
+# IntelliJ IDEA
+# ============================================================
+
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IntelliJ project files
+out/
+
+# IntelliJ module files
+*.iml
+
+# IntelliJ shelf
+.shelf/
+
+# IntelliJ workspace
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+
+# IntelliJ HTTP Client requests
+.idea/httpRequests/
+
+# IntelliJ AI Assistant
+.idea/ai.generation.xml
+
+
+# ============================================================
+# Eclipse
+# ============================================================
+
 .classpath
 .project
-.settings*
+.settings/
+.factorypath
+
+# Eclipse JDT
+.apt_generated/
+.springBeans
+
+# Eclipse metadata
+.metadata/
+
+
+# ============================================================
+# Visual Studio Code
+# ============================================================
+
+.vscode/
+*.code-workspace
+
+# VS Code local history
+.history/
+
+
+# ============================================================
+# NetBeans
+# ============================================================
+
+/nbproject/private/
+/nbbuild/
+/dist/
+/.nb-gradle/
+
+# NetBeans generated files
+.nb-gradle/
+
+
+# ============================================================
+# Gradle
+# ============================================================
+
+# In case Gradle is used alongside Maven
+.gradle/
+build/
+
+# Gradle build output
+!gradle/wrapper/gradle-wrapper.jar
+
+
+# ============================================================
+# Java Language Server / Tooling
+# ============================================================
+
+.classpath
+.project
+.settings/
+
+# Java Language Server workspace
+bin/
+.settings/
+
+
+# ============================================================
+# Logs
+# ============================================================
+
+*.log
+*.log.*
+logs/
+log/
+
+# Application logs
+*.out
+
+
+# ============================================================
+# Temporary files
+# ============================================================
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.orig
+*.rej
+
+*~
+.#*
+*.pid
+*.pid.lock
+
+
+# ============================================================
+# OS generated files
+# ============================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# macOS directory metadata
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# Windows installer files
+*.cab
+*.msi
+*.msix
+
+# Linux
+.directory
+
+# KDE
+.directory
+
+
+# ============================================================
+# Environment / Local Configuration
+# ============================================================
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Local application configuration
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Local Spring configuration
+application-dev.properties
+application-dev.yml
+application-dev.yaml
+
+# Local overrides
+config-local/
+config/local/
+
+
+# ============================================================
+# Secrets / Credentials
+# ============================================================
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Credential files
+credentials
+credentials.*
+secrets/
+secret/
+*.secret
+
+# Cloud credentials
+.aws/
+.gcp/
+.azure/
+
+# Kubernetes local credentials
+kubeconfig
+kubeconfig.*
+*.kubeconfig
+
+
+# ============================================================
+# Test / Coverage
+# ============================================================
+
+# JaCoCo
+jacoco.exec
+jacoco/
+*.exec
+
+# Surefire reports
+surefire-reports/
+
+# Failsafe reports
+failsafe-reports/
+
+# TestNG
+test-output/
+
+# Cucumber
+cucumber-reports/
+
+# Coverage reports
+coverage/
+.coverage/
+
+
+# ============================================================
+# Spring Boot
+# ============================================================
+
+# Spring Boot generated PID
+*.pid
+
+# Spring Boot devtools
+.springBeans
+
+
+# ============================================================
+# Lombok
+# ============================================================
+
+# Lombok generated files
+lombok.config
+
+
+# ============================================================
+# Docker
+# ============================================================
+
+# Local Docker environment
+.docker/
+
+# Docker override files - uncomment if these are local-only
+# docker-compose.override.yml
+
+
+# ============================================================
+# Node.js / Frontend (if Maven project contains frontend)
+# ============================================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+.npm/
+.yarn/
+.pnpm-store/
+
+# Frontend build output
+dist/
+coverage/
+
+
+# ============================================================
+# SonarQube
+# ============================================================
+
+.sonar/
+.scannerwork/
+
+
+# ============================================================
+# Database / Local Development
+# ============================================================
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# H2
+*.mv.db
+*.trace.db
+
+
+# ============================================================
+# Generated Documentation
+# ============================================================
+
+# Javadoc generated output
+javadoc/
+
+
+# ============================================================
+# Build / Packaging
+# ============================================================
+
+*.release
+*.manifest
+
+# Generated sources
+generated-sources/
+generated-test-sources/
+
+
+# ============================================================
+# Profiling / Debugging
+# ============================================================
+
+*.hprof
+*.jfr
+
+
+# ============================================================
+# IDE metadata / project-local files
+# ============================================================
+
+*.launch
+*.classpath
+*.project
+
+
+# ============================================================
+# Local development directories
+# ============================================================
+
+tmp/
+temp/
+.cache/
+.cache-loader/
+
+
+# ============================================================
+# Backup files
+# ============================================================
+
+*.backup
+*.old
+*.save
+*.orig
+
+
+# ============================================================
+# Generated files
+# ============================================================
+
+generated/
+generated-resources/
+
+
+# ============================================================
+# Security scanning / local tool output
+# ============================================================
+
+.trivy/
+.trivyignore.local
+.semgrep/
+.gitleaks/
